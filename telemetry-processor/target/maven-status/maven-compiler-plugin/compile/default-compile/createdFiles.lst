@@ -1,0 +1,7 @@
+com\example\telemetryprocessor\graphql\ProcessedGraphqlController.class
+com\example\telemetryprocessor\contract\TelemetryEvent.class
+com\example\telemetryprocessor\controller\ProcessedTelemetryController.class
+com\example\telemetryprocessor\repo\ProcessedTelemetryRepository.class
+com\example\telemetryprocessor\kafka\TelemetryConsumer.class
+com\example\telemetryprocessor\model\ProcessedTelemetry.class
+com\example\telemetryprocessor\TelemetryProcessorApplication.class

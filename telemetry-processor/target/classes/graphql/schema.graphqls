@@ -1,0 +1,13 @@
+type ProcessedTelemetry {
+  id: ID!
+  sourceEventId: String!
+  assetId: String!
+  metric: String!
+  value: Float!
+  severity: String!
+  processedAt: String!
+}
+
+type Query {
+  recentProcessed: [ProcessedTelemetry!]!
+}

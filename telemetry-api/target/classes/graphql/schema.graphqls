@@ -1,0 +1,11 @@
+type TelemetryEvent {
+  id: ID!
+  assetId: String!
+  metric: String!
+  value: Float!
+  createdAt: String!
+}
+
+type Query {
+  telemetryById(id: ID!): TelemetryEvent
+}

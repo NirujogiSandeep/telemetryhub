@@ -1,0 +1,7 @@
+com\example\telemetryapi\service\TelemetryService.class
+com\example\telemetryapi\dto\TelemetryCreateRequest.class
+com\example\telemetryapi\graphql\TelemetryGraphqlController.class
+com\example\telemetryapi\TelemetryApiApplication.class
+com\example\telemetryapi\controller\TelemetryController.class
+com\example\telemetryapi\repo\TelemetryEventRepository.class
+com\example\telemetryapi\model\TelemetryEvent.class
